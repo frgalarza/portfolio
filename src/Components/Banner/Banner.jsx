@@ -51,7 +51,7 @@ const Banner = () => {
           {/* Botones de acción */}
           <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
             <a
-              href="https://drive.google.com/uc?export=download&id=1Xsjo9ezLGw1HCCm3t2iOJAe5ZO4lgd0M"
+              href="https://drive.google.com/uc?export=download&id=1lkPDE9n0nxhXS2WeXAc84b9XBDBCd3OQ"
               className="inline-flex items-center gap-2.5 px-6 py-3 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-mono font-semibold text-sm sm:text-base transition-all duration-200 shadow-lg shadow-sky-500/20 hover:-translate-y-0.5"
             >
               <Download size={18} />

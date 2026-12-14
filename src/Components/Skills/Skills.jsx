@@ -9,55 +9,81 @@ const skillCategories = [
       {
         name: 'Node.js',
         tag: 'Runtime',
-        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg',
+        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg',
+      },
+      {
+        name: 'NestJS',
+        tag: 'Framework',
+        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg',
+      },
+      {
+        name: 'Java',
+        tag: 'Backend / OOP',
+        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg',
       },
       {
         name: 'Express',
-        tag: 'Framework',
-        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg',
+        tag: 'Web Framework',
+        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg',
         invert: true,
       },
       {
         name: 'PostgreSQL',
         tag: 'SQL Database',
-        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg',
+        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg',
       },
       {
         name: 'Sequelize',
         tag: 'ORM',
-        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/sequelize/sequelize-original.svg',
+        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sequelize/sequelize-original.svg',
       },
     ],
   },
   {
-    title: 'Frontend & Lenguajes',
+    title: 'Lenguajes & Frontend',
     subtitle: 'Para que la API no se vea en texto plano',
     icon: Layout,
     skills: [
       {
+        name: 'TypeScript',
+        tag: 'Typed JS',
+        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg',
+      },
+      {
         name: 'JavaScript',
         tag: 'ES6+',
-        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg',
+        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg',
       },
       {
         name: 'React.js',
         tag: 'UI Library',
-        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg',
+        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg',
+      },
+      {
+        name: 'Next.js',
+        tag: 'React Framework',
+        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg',
+        invert: true,
       },
       {
         name: 'Redux.js',
         tag: 'State',
-        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg',
+        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg',
+      },
+      {
+        name: 'Tailwind CSS',
+        tag: 'Utility CSS',
+        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg',
       },
       {
         name: 'HTML5',
         tag: 'Markup',
-        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg',
+        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg',
       },
       {
         name: 'CSS3',
         tag: 'Styles',
-        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg',
+        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg',
       },
     ],
   },
@@ -85,7 +111,7 @@ const Skills = () => {
         </div>
 
         {/* Grilla de categorías */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
           {skillCategories.map((category) => {
             const IconComponent = category.icon;
             return (

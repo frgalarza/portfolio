@@ -1,5 +1,5 @@
 import foto from './img/foto-perfil.png';
-import { Terminal, Download, Coffee } from 'lucide-react';
+import { Terminal, Download, Coffee, MapPin, Cpu } from 'lucide-react';
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa';
 
 const Banner = () => {
@@ -15,13 +15,11 @@ const Banner = () => {
       <div className="relative max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         {/* Columna izquierda: Presentación y CTAs */}
         <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
-          {/* Badge superior */}
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy border border-sky-400/25 font-mono text-xs sm:text-sm text-sky-400">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
             <span>HTTP 200 OK • Listo para sumar a tu equipo</span>
           </div>
 
-          {/* Títulos con estética de consola */}
           <div className="space-y-3">
             <p className="font-mono text-sky-400 text-sm sm:text-base flex items-center justify-center lg:justify-start gap-2">
               <Terminal size={18} />
@@ -40,7 +38,6 @@ const Banner = () => {
             </h2>
           </div>
 
-          {/* Descripción con personalidad y humor */}
           <p className="text-slate-400 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
             Estudiante de Ingeniería en Sistemas y fanático de diseñar APIs sólidas,
             optimizar consultas y resolver bugs que yo mismo creé hace cinco minutos.
@@ -48,7 +45,6 @@ const Banner = () => {
             el resto lo charlamos con humor.
           </p>
 
-          {/* Botones de acción */}
           <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
             <a
               href="https://drive.google.com/uc?export=download&id=1lkPDE9n0nxhXS2WeXAc84b9XBDBCd3OQ"
@@ -82,13 +78,12 @@ const Banner = () => {
           </div>
         </div>
 
-        {/* Columna derecha: Foto enmarcada como ventana de editor */}
+        {/* Columna derecha: Tarjeta de perfil estilo IDE */}
         <div className="lg:col-span-5 flex justify-center">
           <div className="relative group max-w-xs sm:max-w-sm w-full">
-            {/* Resplandor detrás de la tarjeta */}
+            {/* Resplandor exterior */}
             <div className="absolute -inset-2 bg-gradient-to-tr from-sky-500/25 via-blue-600/20 to-indigo-500/25 rounded-2xl blur-xl opacity-75 group-hover:opacity-100 transition duration-500" />
 
-            {/* Tarjeta estilo ventana IDE */}
             <div className="relative rounded-2xl bg-navy border border-sky-400/20 shadow-2xl overflow-hidden">
               {/* Barra superior de ventana */}
               <div className="flex items-center justify-between px-4 py-2.5 bg-slate-900/90 border-b border-slate-800">
@@ -103,16 +98,44 @@ const Banner = () => {
                 <span className="w-8" />
               </div>
 
-              {/* Contenedor con fondo degradado azul para integrar el recorte PNG */}
-              <div className="relative bg-gradient-to-b from-slate-900 via-[#0f1c34] to-sky-950/50 pt-6 px-4 flex justify-center">
-                <img
-                  src={foto}
-                  alt="Franco Galarza"
-                  className="w-64 sm:w-72 h-auto object-contain drop-shadow-[0_10px_20px_rgba(0,0,0,0.6)] group-hover:scale-[1.02] transition-transform duration-300"
-                />
+              {/* Área del Avatar con backlight azul y recorte circular */}
+              <div className="relative bg-gradient-to-b from-slate-900 via-[#0f1c34] to-navy pt-8 pb-6 px-6 flex flex-col items-center">
+                <div className="relative">
+                  {/* Halo celeste detrás de tu cabeza/hombros para despegar del fondo */}
+                  <div className="absolute inset-0 rounded-full bg-sky-400/30 blur-xl scale-105 group-hover:bg-sky-400/40 transition" />
+
+                  {/* Contenedor circular que oculta el corte recto inferior */}
+                  <div className="relative w-44 h-44 sm:w-48 sm:h-48 rounded-full overflow-hidden bg-gradient-to-b from-sky-900/50 to-slate-900 ring-2 ring-sky-400/50 shadow-xl">
+                    <img
+                      src={foto}
+                      alt="Franco Galarza"
+                      className="w-full h-full object-cover object-top scale-105 contrast-[1.03] group-hover:scale-110 transition-transform duration-300"
+                    />
+                    {/* Degradado sutil abajo para suavizar el borde de la remera */}
+                    <div className="absolute inset-x-0 bottom-0 h-8 bg-gradient-to-t from-slate-950/70 to-transparent pointer-events-none" />
+                  </div>
+                </div>
+
+                {/* Mini ficha técnica debajo del avatar */}
+                <div className="mt-5 w-full space-y-2 pt-4 border-t border-slate-800/80 font-mono text-xs">
+                  <div className="flex items-center justify-between text-slate-400">
+                    <span className="flex items-center gap-1.5">
+                      <Cpu size={13} className="text-sky-400" />
+                      <span>core_stack</span>
+                    </span>
+                    <span className="text-slate-200">Node • NestJS • TS</span>
+                  </div>
+                  <div className="flex items-center justify-between text-slate-400">
+                    <span className="flex items-center gap-1.5">
+                      <MapPin size={13} className="text-sky-400" />
+                      <span>location</span>
+                    </span>
+                    <span className="text-slate-200">Buenos Aires, AR</span>
+                  </div>
+                </div>
               </div>
 
-              {/* Pie de ventana con detalle dev */}
+              {/* Pie de ventana */}
               <div className="px-4 py-2.5 bg-slate-900/90 border-t border-slate-800 flex items-center justify-between font-mono text-xs text-slate-400">
                 <span className="text-sky-400">UTF-8</span>
                 <span className="flex items-center gap-1.5">

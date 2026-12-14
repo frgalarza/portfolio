@@ -1,105 +1,159 @@
-import styles from "./Skills.module.css";
+import { Server, Layout, Terminal } from 'lucide-react';
+
+const skillCategories = [
+  {
+    title: 'Backend & Bases de Datos',
+    subtitle: 'Donde ocurre la verdadera magia',
+    icon: Server,
+    skills: [
+      {
+        name: 'Node.js',
+        tag: 'Runtime',
+        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg',
+      },
+      {
+        name: 'Express',
+        tag: 'Framework',
+        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg',
+        invert: true,
+      },
+      {
+        name: 'PostgreSQL',
+        tag: 'SQL Database',
+        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg',
+      },
+      {
+        name: 'Sequelize',
+        tag: 'ORM',
+        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/sequelize/sequelize-original.svg',
+      },
+    ],
+  },
+  {
+    title: 'Frontend & Lenguajes',
+    subtitle: 'Para que la API no se vea en texto plano',
+    icon: Layout,
+    skills: [
+      {
+        name: 'JavaScript',
+        tag: 'ES6+',
+        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg',
+      },
+      {
+        name: 'React.js',
+        tag: 'UI Library',
+        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg',
+      },
+      {
+        name: 'Redux.js',
+        tag: 'State',
+        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg',
+      },
+      {
+        name: 'HTML5',
+        tag: 'Markup',
+        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg',
+      },
+      {
+        name: 'CSS3',
+        tag: 'Styles',
+        icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg',
+      },
+    ],
+  },
+];
 
 const Skills = () => {
+  return (
+    <section
+      id="skills"
+      className="py-20 px-6 bg-midnight border-t border-slate-800/60"
+    >
+      <div className="max-w-6xl mx-auto space-y-12">
+        {/* Encabezado de sección */}
+        <div className="space-y-2">
+          <p className="font-mono text-sky-400 text-sm">
+            {'// 03. tech_stack'}
+          </p>
+          <h2 className="text-3xl sm:text-4xl font-bold text-slate-50 tracking-tight">
+            Stack &amp; Tecnologías
+          </h2>
+          <p className="text-slate-400 text-base max-w-2xl">
+            Las herramientas con las que construyo proyectos todos los días (y
+            cuya documentación juro que leo antes de tocar código).
+          </p>
+        </div>
 
-    return (
-        <section id="skills" className={styles.section}>
-          <h2 className={styles.title}>Tecnologias</h2>
-            <ul className={styles.ul}>
-              {/* Lenguajes */}
-              <li className={styles.li}>
-                JavaScript
-                <img
-                  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-                  alt="javascript"
-                  width="40"
-                  height="40"
-                  className={styles.img}
-                />
-              </li>
-              <li className={styles.li}>
-                HTML5
-                <img
-                  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
-                  alt="html5"
-                  width="40"
-                  height="40"
-                  className={styles.img}
-                />
-              </li>
-              <li className={styles.li}>
-                CSS3
-                <img
-                  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"
-                  alt="css3"
-                  width="40"
-                  height="40"
-                  className={styles.img}
-                />
-              </li>
-              <li className={styles.li}>
-                React.js
-                <img
-                  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"
-                  alt="react"
-                  width="40"
-                  height="40"
-                  className={styles.img}
-                />
-              </li>
-              <li className={styles.li}>
-                Redux.js
-                <img
-                  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg"
-                  alt="redux"
-                  width="40"
-                  height="40"
-                  className={styles.img}
-                />
-              </li>
-              <li className={styles.li}>
-                Node.js
-                <img
-                  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg"
-                  alt="nodejs"
-                  width="40"
-                  height="40"
-                  className={styles.img}
-                />
-              </li>
-              <li className={styles.li}>
-                Express
-                <img
-                  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg"
-                  alt="express"
-                  width="40"
-                  height="40"
-                  className={styles.img}
-                />
-              </li>
-              <li className={styles.li}>
-                Sequelize
-                <img
-                  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sequelize/sequelize-original.svg"
-                  alt="sequelize"
-                  width="40"
-                  height="40"
-                  className={styles.img}
-                />
-              </li>
-              <li className={styles.li}>
-                PostgreSQL
-                <img
-                  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg"
-                  alt="postgresql"
-                  width="40"
-                  height="40"
-                  className={styles.img}
-                />
-              </li>
-            </ul>
-        </section>
-      );
-    };
-    
-    export default Skills;
+        {/* Grilla de categorías */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          {skillCategories.map((category) => {
+            const IconComponent = category.icon;
+            return (
+              <div
+                key={category.title}
+                className="rounded-2xl bg-navy border border-slate-800 hover:border-sky-400/30 p-6 sm:p-8 shadow-xl transition-colors"
+              >
+                {/* Header de la categoría */}
+                <div className="flex items-start gap-3.5 pb-6 mb-6 border-b border-slate-800/80">
+                  <div className="p-2.5 rounded-xl bg-sky-500/10 border border-sky-400/20 text-sky-400">
+                    <IconComponent size={22} />
+                  </div>
+                  <div>
+                    <h3 className="font-mono text-lg font-semibold text-slate-100">
+                      {category.title}
+                    </h3>
+                    <p className="text-slate-400 text-xs sm:text-sm mt-0.5">
+                      {category.subtitle}
+                    </p>
+                  </div>
+                </div>
+
+                {/* Lista de tecnologías */}
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  {category.skills.map((skill) => (
+                    <li
+                      key={skill.name}
+                      className="group flex items-center gap-3.5 p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-sky-400/40 hover:-translate-y-0.5 transition-all duration-200"
+                    >
+                      <div className="w-10 h-10 rounded-lg bg-midnight/90 border border-slate-800 flex items-center justify-center p-2 shrink-0 group-hover:border-sky-400/30 transition">
+                        <img
+                          src={skill.icon}
+                          alt={skill.name}
+                          className={`w-full h-full object-contain ${
+                            skill.invert ? 'invert' : ''
+                          }`}
+                        />
+                      </div>
+
+                      <div className="min-w-0">
+                        <p className="font-mono text-sm font-semibold text-slate-100 group-hover:text-sky-400 transition-colors truncate">
+                          {skill.name}
+                        </p>
+                        <span className="font-mono text-[11px] text-slate-400">
+                          {skill.tag}
+                        </span>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            );
+          })}
+        </div>
+
+        {/* Nota estilo consola al pie */}
+        <div className="flex items-center gap-2.5 px-4 py-3 rounded-xl bg-navy/60 border border-slate-800/80 font-mono text-xs sm:text-sm text-slate-400">
+          <Terminal size={16} className="text-sky-400 shrink-0" />
+          <span>
+            <span className="text-sky-400">$</span> git commit -m{' '}
+            <span className="text-emerald-400">
+              "feat: siempre sumando nuevas tecnologías al stack"
+            </span>
+          </span>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Skills;
